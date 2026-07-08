@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+This is my first attempt at a Profile-README file. I have ~~once~~ _occasionally_ used markdown, but **not very often**.
+
 <!--
 **tomzett11/tomzett11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
